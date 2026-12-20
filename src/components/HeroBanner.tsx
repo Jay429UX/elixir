@@ -23,7 +23,7 @@ const banners: BannerData[] = [
   {
     id: "1",
     title: "Alchemist's Guarantee",
-    subtitle: "$100 RISK-FREE BET",
+    subtitle: "$100 FREE BET",
     description: "Back your first play with the King's potion and get 100% back as bonus funds if it misses.",
     mobileDescription: "100% back in bonus funds if it misses.",
     ctaText: "Claim Guarantee",
@@ -64,7 +64,7 @@ export default function HeroBanner({ onBrowseOriginals, onBrowseGames }: { onBro
 
   return (
     <>
-    <div className="relative mb-6 xl:mb-8">
+    <div className="relative mb-4 sm:mb-6 xl:mb-8">
     <div
       ref={scrollerRef}
       onScroll={handleScroll}

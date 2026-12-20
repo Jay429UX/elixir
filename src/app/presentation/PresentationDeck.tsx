@@ -65,7 +65,7 @@ const SLIDES: SlideMeta[] = [
     kicker: "THE ELIXIR EXPERIENCE",
     title: "A Living Brand World You Can Feel",
     notes:
-      "Let the live videos sell the product: the Alchemist King brings personality to every touchpoint — from the $100 Risk-Free Guarantee hero to Pick Your Potion and Free Spins — paired with tactile 3D CTAs that make every click rewarding.",
+      "Let the live videos sell the product: the Alchemist King brings personality to every touchpoint — from the $100 Free Bet hero to Pick Your Potion and Free Spins — paired with tactile 3D CTAs that make every click rewarding.",
   },
   {
     id: "conversion",
@@ -313,7 +313,7 @@ export default function PresentationDeck() {
                       Alchemist&apos;s Guarantee
                     </p>
                     <p className="font-[family-name:var(--font-hero)] text-3xl font-black leading-[0.95] tracking-[-0.03em] text-white">
-                      $100 RISK-FREE BET
+                      $100 FREE BET
                     </p>
                     <p className="text-xs leading-relaxed text-[#ded5eb]">
                       Storytelling, motion, and offer unified into one unforgettable hero moment.

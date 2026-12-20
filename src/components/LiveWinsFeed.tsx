@@ -153,8 +153,8 @@ export default function LiveWinsFeed() {
   };
 
   return (
-    <section aria-labelledby="live-wins-title" className="mb-6">
-      <div className="flex items-center gap-3 mb-3">
+    <section aria-labelledby="live-wins-title" className="mb-3 sm:mb-6">
+      <div className="flex items-center gap-3 mb-1 sm:mb-3">
         <div className="flex items-center gap-2">
           <span className="relative flex size-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
@@ -172,12 +172,12 @@ export default function LiveWinsFeed() {
 
       {/* Relative container for gradient fades */}
       <div
-        className="relative overflow-hidden -mx-1 -mt-3"
+        className="relative overflow-hidden -mx-1 -mt-1 sm:-mt-3"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >
-        {/* Inner container with extra top padding so hover lift + rising fizz bubbles never clip */}
-        <div className="pt-8 pb-4 px-1">
+        {/* Inner container with extra top padding on desktop so hover lift + rising fizz bubbles never clip */}
+        <div className="pt-3 pb-2 sm:pt-8 sm:pb-4 px-1">
           <div
             className="flex gap-3 transition-transform duration-300 ease-out"
             style={{ width: 'fit-content' }}

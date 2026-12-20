@@ -81,7 +81,7 @@ export default function GameFilters({ onSortChange, onCategoryChange }: GameFilt
   const selectedCategory = categories.find(c => c.id === activeCategory);
 
   return (
-    <div className="mb-6">
+    <div className="mb-4 sm:mb-6">
       <div className="flex flex-wrap items-center gap-4">
         {/* Category Dropdown */}
         <div className="relative">

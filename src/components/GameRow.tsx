@@ -109,9 +109,9 @@ export default function GameRow({
   const edgeMask = `linear-gradient(to right, ${canScrollLeft ? "transparent 0, black 28px" : "black 0"}, black calc(100% - ${canScrollRight ? 28 : 0}px), ${canScrollRight ? "transparent 100%" : "black 100%"})`;
 
   return (
-    <section id={title.toLowerCase().replace(/[^a-z0-9]+/g, "-")} tabIndex={-1} className="mb-9 scroll-mt-24">
+    <section id={title.toLowerCase().replace(/[^a-z0-9]+/g, "-")} tabIndex={-1} className="mb-6 sm:mb-9 scroll-mt-24">
       {/* Header */}
-      <div className="flex items-center justify-between gap-3 mb-3">
+      <div className="flex items-center justify-between gap-3 mb-2 sm:mb-3">
         <div className="flex min-w-0 flex-wrap items-center gap-2.5">
           {icon && <span className="text-dicey-accent">{icon}</span>}
           <h2 className="text-lg font-semibold tracking-[-0.02em] leading-6 text-white">{title}</h2>

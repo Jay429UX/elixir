@@ -14,7 +14,7 @@ export default function WelcomeBonusModal({ isOpen, onClose, onExplore }: { isOp
         </div>
         <div className="px-6 pb-7 pt-2 sm:px-8 sm:pb-8">
           <h2 id="welcome-bonus-title" className="hero-headline text-[2.15rem] leading-none text-white sm:text-5xl">Your first play,<br />backed by the King.</h2>
-          <p className="hero-headline mb-4 mt-5 text-3xl leading-tight text-[var(--text-accent)]">$100 Risk-Free Bet</p>
+          <p className="hero-headline mb-4 mt-5 text-3xl leading-tight text-[var(--text-accent)]">$100 Free Bet</p>
           <p className="ui-body">Place your first wager with confidence — if it misses, we refund 100% in bonus funds up to $100.</p>
           <dl className="ui-detail-grid my-6">
             <div><dt className="ui-caption">Refund back</dt><dd className="ui-detail-value">100%</dd></div>

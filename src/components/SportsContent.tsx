@@ -357,7 +357,7 @@ const SPORTS_BANNERS = [
   {
     id: "sb1",
     eyebrow: "ALCHEMIST'S GUARANTEE",
-    title: "$100 Risk-Free First Sports Bet",
+    title: "$100 Free First Sports Bet",
     description: "Back your first match or race with the King's potion — 100% refunded in bonus funds if it misses.",
     cta: "Explore Football",
     action: "football" as const,

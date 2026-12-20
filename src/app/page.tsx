@@ -229,7 +229,7 @@ export default function Home() {
 
       {/* Main Content */}
       <main className={`pt-[calc(4rem+env(safe-area-inset-top,0px))] pb-[calc(5rem+env(safe-area-inset-bottom,0px))] lg:pb-0 ${isSidebarCollapsed ? 'lg:ml-[88px]' : 'lg:ml-[272px]'} ${isChatOpen ? 'lg:mr-80' : 'mr-0'}`}>
-        <div className="px-4 py-6 sm:p-6 xl:p-8 max-w-[1440px] mx-auto">
+        <div className="px-4 py-4 sm:p-6 xl:p-8 max-w-[1440px] mx-auto">
           <h1 className="sr-only">Elixir casino and sports</h1>
           {activeTab === "casino" ? (
             <>
